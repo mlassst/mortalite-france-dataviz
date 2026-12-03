@@ -1,0 +1,10 @@
+# Données Insee téléchargées automatiquement
+data/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Système
+.DS_Store
